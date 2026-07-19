@@ -30,8 +30,7 @@ Generate realistic AI voices, clone voices, design custom voices, and synthesize
 
 Click the notebook below to get started.
 
-> **(Add your Colab badge here after uploading the notebook.)**
-
+Link 
 ```md
 https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing
 ```
@@ -191,3 +190,5 @@ If this repository helped you, consider giving it a ⭐ on GitHub!
 It helps others discover the project and supports future updates.
 
 Happy Voice Cloning! 🎙️
+
+

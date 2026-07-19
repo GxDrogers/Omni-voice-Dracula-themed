@@ -33,7 +33,7 @@ Click the notebook below to get started.
 > **(Add your Colab badge here after uploading the notebook.)**
 
 ```md
-[![Open In Colab]([https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing](YOUR_COLAB_LINK)
+[!https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing]
 ```
 
 ---

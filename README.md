@@ -31,9 +31,10 @@ Generate realistic AI voices, clone voices, design custom voices, and synthesize
 Click the notebook below to get started.
 
 Link 
-```md
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing)
-```
+
+<a href="https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
 
 ---
 

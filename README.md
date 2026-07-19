@@ -32,7 +32,7 @@ Click the notebook below to get started.
 
 Link 
 ```md
-https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tgfxR5xY2ZZixi2B2Er0hR7EEw4qCW9b?usp=sharing)
 ```
 
 ---
